@@ -15,6 +15,10 @@ volatile sig_atomic_t tiempo;
 
 void mi_manejador(int s) {
     if (tiempo > 0) {
+// Imprimir cuánto falta
+ // Restar 1 al tiempo
+ // Volver a armar la alarma con alarm(1)
+
         printf("Faltan %d segundos...\n", tiempo);
         tiempo--;
         alarm(1);
